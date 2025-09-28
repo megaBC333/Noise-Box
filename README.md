@@ -37,7 +37,7 @@ A portable ESP32-based soundboard that plays WAV files from an SD card. Cycle th
 
 [<ins>**Little Speaker**<ins>](https://www.aliexpress.us/item/3256801440345695.html?spm=a2g0o.order_list.order_list_main.193.30e31802xxOJnA&gatewayAdapt=glo2usa)
 
-[**Output Jack**](https://www.aliexpress.us/item/2255799848834191.html?spm=a2g0o.productlist.main.39.3f51Kwg7Kwg712&algo_pvid=bbee637c-8742-4a2d-ad4f-58aec2eedf7d&algo_exp_id=bbee637c-8742-4a2d-ad4f-58aec2eedf7d-38&pdp_ext_f=%7B%22order%22%3A%2224%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%214.84%214.84%21%21%214.84%214.84%21%40210313e917590876949343660e9b4c%2112000027000515954%21sea%21US%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A5ed76ad4%3Bm03_new_user%3A-29895&curPageLogUid=l4tsxkPv12PA&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A4000035148943%7C_p_origin_prod%3A)
+[**Output Jack**](https://www.aliexpress.us/item/3256805402949123.html?spm=a2g0o.productlist.main.14.16b219539zrCzn&algo_pvid=deb65f5a-f668-4110-8f34-565930579452&algo_exp_id=deb65f5a-f668-4110-8f34-565930579452-13&pdp_ext_f=%7B%22order%22%3A%22286%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%213.23%213.23%21%21%2122.96%2122.96%21%402101e9a217590924881287173ee4b9%2112000033663533137%21sea%21US%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A5ed76ad4%3Bm03_new_user%3A-29895&curPageLogUid=WPY2IRM4n3rB&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005005589263875%7C_p_origin_prod%3A)
 
 
 
@@ -87,11 +87,9 @@ A portable ESP32-based soundboard that plays WAV files from an SD card. Cycle th
 
 * *FMT → GPIO21* (pulled LOW in code for I²S mode)
 
-Outputs:
+Outputs (to mono jack):
 
-* *LROUT → jack tip (left)*
-
-* *ROUT → jack ring (right)*
+* *LROUT → jack tip*
 
 * *AGND → jack sleeve (ground)*
 
@@ -472,5 +470,5 @@ void loop(){
  <img width="312" height="457" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/317dead9-ef09-4368-9587-f4b90fd7490a" />
  <img width="351" height="319" alt="Screenshot (50)" src="https://github.com/user-attachments/assets/b5a929da-0120-4cf1-b4b9-9035b2006cb2" />
 
- # Enclosure DXF Files
+ # Enclosure DXF Files included (for laser cutting)
 
